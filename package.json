@@ -1,0 +1,26 @@
+{
+  "name": "domaingrabber",
+  "version": "0.0.1",
+  "description": "Grab site domains and IPs",
+  "keywords": [
+    "Amnezia",
+    "Split",
+    "Domain",
+    "IP"
+  ],
+  "homepage": "https://github.com/Ohar/DomainGrabber#readme",
+  "bugs": {
+    "url": "https://github.com/Ohar/DomainGrabber/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ohar/DomainGrabber.git"
+  },
+  "license": "MIT",
+  "author": "Ohar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
